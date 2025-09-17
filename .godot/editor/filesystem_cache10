@@ -1,0 +1,83 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1757972093
+default_bus_layout.tres::AudioBusLayout/AudioBusLayout::651142914736216716::1757443921::0::1::::<><><>0<>0<><>::
+::res://arte/::1757443921
+::res://assets/::1757443921
+::res://assets/audio/::1757443921
+::res://escenas/::1757907942
+configuracion.tscn::PackedScene/PackedScene::4343297954076590730::1757453372::0::1::::<><><>0<>0<><>::uid://duvvnrfnru2wb::::res://scripts/Configuracion.gd<>uid://k660o82rlk3n::::res://imagenes/Imagen menu principal 1920x1080.png<>uid://ca3rtu5f54jyf::::res://fuentes/ComicNeue-Bold.ttf<>uid://wraeo6rqta1n::::res://theme/EcoKidsTheme.tres
+GestorPreguntas.tscn::PackedScene::5275205554774380659::1757907941::0::1::::<><><>0<>0<><>::uid://bc3o8gyu4y5ms::::res://scripts/niveles/GestorPreguntas.gd<>uid://bcfqscmm450gd::::res://escenas/paneles/PanelOpcionMultiple.tscn<>uid://chlugk0tuerw7::::res://escenas/paneles/PanelVF.tscn<>uid://cr6w6wnt1vrh1::::res://escenas/paneles/PanelCompletar.tscn<>uid://cncp87jyp86du::::res://escenas/paneles/PanelAsociar.tscn
+juego.tscn::PackedScene/PackedScene::6711124871523010903::1757531639::0::1::::<><><>0<>0<><>::uid://cvyfx5u2r62io::::res://scripts/Juego.gd<>uid://cdjbn5uykido4::::res://escenas/Trash.tscn<>uid://bk3dvlb54sgcn::::res://escenas/Player.tscn<>uid://d8k73mdktgu5::::res://ui/HUD.tscn
+MainMenu.tscn::PackedScene::809708764967424733::1757907942::0::1::::<><><>0<>0<><>::uid://23ygh83pmunq::::res://scripts/MainMenu.gd<>uid://wraeo6rqta1n::::res://theme/EcoKidsTheme.tres<>uid://k660o82rlk3n::::res://imagenes/Imagen menu principal 1920x1080.png<>uid://ca3rtu5f54jyf::::res://fuentes/ComicNeue-Bold.ttf
+Nivel.tscn::PackedScene::5087766702218994605::1757907941::0::1::::<><><>0<>0<><>::uid://caaf7diun2wv1::::res://scripts/niveles/Nivel.gd<>uid://chfl4nw6hwl3p::::res://escenas/GestorPreguntas.tscn<>uid://k660o82rlk3n::::res://imagenes/Imagen menu principal 1920x1080.png<>uid://cog1jl7fwvpfo::::res://escenas/PauseMenu.tscn<>uid://hrne8frkwxsi::::res://ui/ResultsOverlay.tscn
+Parque.tscn::PackedScene/PackedScene::1419774945007701191::1757443921::0::1::::<><><>0<>0<><>::
+PauseMenu.tscn::PackedScene::5769466786248098588::1757907942::0::1::::<><><>0<>0<><>::uid://dk1w37sbw4ikh::::res://ui/PauseMenu.gd
+Player.tscn::PackedScene/PackedScene::3146331930541587785::1757443921::0::1::::<><><>0<>0<><>::uid://bxj8a2l4n2qlr::::res://scripts/Player.gd<>uid://techdq8b5lm0::::res://imagenes/Sprites/pngegg.png
+Trash.tscn::PackedScene/PackedScene::5002072838101091941::1757443921::0::1::::<><><>0<>0<><>::uid://ksl8qy7tsvin::::res://imagenes/Sprites/favpng_61f286e23acd6cf1da67ebb6fb584c87.png<>uid://c888eu4r281k7::::res://scripts/Trash.gd
+WorldSelect.tscn::PackedScene/PackedScene::6302324771074728312::1757532584::0::1::::<><><>0<>0<><>::uid://k660o82rlk3n::::res://imagenes/Imagen menu principal 1920x1080.png<>uid://d20e415pw3roq::::res://scripts/WorldSelect.gd
+::res://escenas/mundos/::1757443921
+::res://escenas/mundos/bosque/::1757532584
+BosqueLevelSelect.tscn::PackedScene/PackedScene::8110856964570102841::1757532584::0::1::::<><><>0<>0<><>::uid://cgh7378undiom::::res://scripts/BosqueLevelSelect.gd
+::res://escenas/mundos/ciudad/::1757449010
+CiudadLevelSelect.tscn::PackedScene/PackedScene::3990928916415893079::1757449010::0::1::::<><><>0<>0<><>::uid://k660o82rlk3n::::res://imagenes/Imagen menu principal 1920x1080.png<>uid://ypsl5enjx6ch::::res://scripts/CiudadLevelSelect.gd
+::res://escenas/mundos/mar/::1757449010
+MarLevelSelect.tscn::PackedScene/PackedScene::3368703973783599976::1757449010::0::1::::<><><>0<>0<><>::uid://k660o82rlk3n::::res://imagenes/Imagen menu principal 1920x1080.png<>uid://d4kqln0tgvx8q::::res://scripts/MarLevelSelect.gd
+::res://escenas/mundos/nieve/::1757449009
+NieveLevelSelect.tscn::PackedScene/PackedScene::8108952155125566790::1757449009::0::1::::<><><>0<>0<><>::uid://k660o82rlk3n::::res://imagenes/Imagen menu principal 1920x1080.png<>uid://dtwwfln23eykv::::res://scripts/NieveLevelSelect.gd
+::res://escenas/niveles/::1757443921
+::res://escenas/paneles/::1757907942
+PanelAsociar.tscn::PackedScene::5690396472041373742::1757907942::0::1::::<><><>0<>0<><>::uid://cayqpkn1537nu::::res://scripts/paneles/PanelAsociar.gd
+PanelCompletar.tscn::PackedScene::6031439729555543348::1757907942::0::1::::<><><>0<>0<><>::uid://xb8r84vn4kvl::::res://scripts/paneles/PanelCompletar.gd
+PanelOpcionMultiple.tscn::PackedScene::2538124000083556595::1757907942::0::1::::<><><>0<>0<><>::uid://u6rpqvc1bffp::::res://scripts/paneles/PanelOpcionMultiple.gd
+PanelVF.tscn::PackedScene::5288097047509634256::1757907942::0::1::::<><><>0<>0<><>::uid://dknjq4uvx8fw6::::res://scripts/paneles/PanelVF.gd
+::res://fuentes/::1757443995
+ComicNeue-Bold.ttf::FontFile/FontFile::4831711160540652353::1757443921::1757443995::1::::<><><>0<>0<>e9ccb6f46b5f302d8973266ecc6e051d<>res://.godot/imported/ComicNeue-Bold.ttf-b8b3f17005527d146184e9282c7b2072.fontdata::
+::res://iconos/::1757443995
+icono_altavoz.png::CompressedTexture2D/CompressedTexture2D::8864494886079733422::1757443921::1757443995::1::::<><><>0<>0<>ddc176f6e1f9d1a1d409c4d4c49f444b<>res://.godot/imported/icono_altavoz.png-cb16614bb9bc9519c89d1a6be12c17e4.ctex::
+icono_fx.png::CompressedTexture2D/CompressedTexture2D::8457039989361917618::1757443921::1757443995::1::::<><><>0<>0<>3f0521cda48d738773abb990e05e3f39<>res://.godot/imported/icono_fx.png-10ddb7a6dfab8148da167cc08a15f4d5.ctex::
+icono_musica.png::CompressedTexture2D/CompressedTexture2D::1112409784522695043::1757443921::1757443995::1::::<><><>0<>0<>c386c00b366ca81b51bf6aa6fd79395e<>res://.godot/imported/icono_musica.png-8f7f1ffad3c99b61df622c02d3fc3744.ctex::
+::res://imagenes/::1757443996
+Imagen menu principal 1920x1080.png::CompressedTexture2D/CompressedTexture2D::767811805934926453::1757443921::1757443996::1::::<><><>0<>0<>60defaed782e01ac4c91122c232e15f0<>res://.godot/imported/Imagen menu principal 1920x1080.png-140fdf20d757b05e71c5bb37b6162f65.ctex::
+::res://imagenes/Sprites/::1757443995
+favpng_61f286e23acd6cf1da67ebb6fb584c87.png::CompressedTexture2D/CompressedTexture2D::739774933001656753::1757443921::1757443995::1::::<><><>0<>0<>8c589d1773290db35f74acc96afbd197<>res://.godot/imported/favpng_61f286e23acd6cf1da67ebb6fb584c87.png-446bdf914b75b82ba382690747cbf9b1.ctex::
+pngegg (4).png::CompressedTexture2D/CompressedTexture2D::1082290013799006266::1757443921::1757443995::1::::<><><>0<>0<>1285f53d58ca9803943a39fe0bba14ca<>res://.godot/imported/pngegg (4).png-09e5646a0cfffbb2e95cca147fed5ff6.ctex::
+pngegg.png::CompressedTexture2D/CompressedTexture2D::1341979658470540285::1757443921::1757443995::1::::<><><>0<>0<>69e991095d116729886b797f906eb5ab<>res://.godot/imported/pngegg.png-d94692c4ea04f852c1d14c3565dc9181.ctex::
+::res://scripts/::1757907871
+BosqueLevelSelect.gd::GDScript/GDScript::5210419752142637616::1757454988::0::1::::<>Control<><>0<>0<><>::
+CiudadLevelSelect.gd::GDScript/GDScript::1716612045709773487::1757454671::0::1::::<>Control<><>0<>0<><>::
+Configuracion.gd::GDScript/GDScript::8607690030079236329::1757448419::0::1::::MenuConfiguracion<>Control<><>0<>0<><>::
+HUD.gd::GDScript::1761081597663325350::1757907871::0::1::::<>CanvasLayer<><>0<>0<><>::
+Juego.gd::GDScript/GDScript::6296698415953278450::1757443921::0::1::::<>Node2D<><>0<>0<><>::
+MainMenu.gd::GDScript/GDScript::1954369697865101482::1757534026::0::1::::MainMenu<>Control<><>0<>0<><>::
+MarLevelSelect.gd::GDScript/GDScript::9216374132035863798::1757448979::0::1::::<>Control<><>0<>0<><>::
+NieveLevelSelect.gd::GDScript/GDScript::8539611692705288393::1757448669::0::1::::<>Control<><>0<>0<><>::
+Parque.gd::GDScript/GDScript::4979275593898225500::1757443921::0::1::::<>Node<><>0<>0<><>::
+Player.gd::GDScript/GDScript::4021348584375059407::1757443921::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Trash.gd::GDScript/GDScript::7159209573338297972::1757443921::0::1::::<>Area2D<><>0<>0<><>::
+WorldSelect.gd::GDScript/GDScript::9106266341815267408::1757443921::0::1::::<>Control<><>0<>0<><>::
+::res://scripts/niveles/::1757907871
+GestorPreguntas.gd::GDScript::2585510270344279090::1757907871::0::1::::GestorPreguntas<>Control<><>0<>0<><>::
+Nivel.gd::GDScript/GDScript::4773202268610645092::1757900289::0::1::::<>Node<><>0<>0<><>::
+::res://scripts/paneles/::1757907594
+PanelAsociar.gd::GDScript/GDScript::4823385238814981518::1757907594::0::1::::PanelAsociar<>PanelBasePregunta<><>0<>0<><>::
+PanelBasePregunta.gd::GDScript/GDScript::5762043224448770407::1757791830::0::1::::PanelBasePregunta<>Control<><>0<>0<><>::
+PanelCompletar.gd::GDScript/GDScript::1618443579729032341::1757906371::0::1::::PanelCompletar<>PanelBasePregunta<><>0<>0<><>::
+PanelOpcionMultiple.gd::GDScript/GDScript::1468832431862259957::1757904374::0::1::::PanelOpcionMultiple<>PanelBasePregunta<><>0<>0<><>::
+PanelVF.gd::GDScript/GDScript::7888563978959206327::1757879095::0::1::::PanelVF<>PanelBasePregunta<><>0<>0<><>::
+::res://scripts/preguntas/::1757907871
+Pregunta.gd::GDScript/GDScript::7419601903968960101::1757446424::0::1::::Pregunta<>Resource<><>0<>0<><>::
+PreguntaAsociar.gd::GDScript::8964132138671012917::1757907871::0::1::::PreguntaAsociar<>Pregunta<><>0<>0<><>::
+PreguntaCompletar.gd::GDScript/GDScript::8959982555174216488::1757446456::0::1::::PreguntaCompletar<>Pregunta<><>0<>0<><>::
+PreguntaOpcionMultiple.gd::GDScript/GDScript::2565916343494713415::1757446433::0::1::::PreguntaOpcionMultiple<>Pregunta<><>0<>0<><>::
+PreguntaVF.gd::GDScript/GDScript::5897384783220595920::1757446445::0::1::::PreguntaVF<>Pregunta<><>0<>0<><>::
+::res://scripts/sesiones/::1757898030
+GameSession.gd::GDScript/GDScript::331882662760862907::1757898030::0::1::::<>Node<><>0<>0<><>::
+::res://theme/::1757907871
+Ecokid.tres::Theme/Theme::2528885649719478724::1757443921::0::1::::<><><>0<>0<><>::uid://ca3rtu5f54jyf::::res://fuentes/ComicNeue-Bold.ttf
+EcoKidsTheme.tres::Theme::1579256909041718393::1757907871::0::1::::<><><>0<>0<><>::uid://ca3rtu5f54jyf::::res://fuentes/ComicNeue-Bold.ttf
+EcoKidsThemeReal.tres::Theme::4743819237867110843::1757907871::0::1::::<><><>0<>0<><>::uid://ca3rtu5f54jyf::::res://fuentes/ComicNeue-Bold.ttf
+::res://ui/::1757907942
+HUD.tscn::PackedScene::279356801472572150::1757907942::0::1::::<><><>0<>0<><>::uid://0dc0ywbtgqks::::res://scripts/HUD.gd<>uid://pojfnd4iy46i::::res://imagenes/Sprites/pngegg (4).png
+PauseMenu.gd::GDScript/GDScript::7916211793765048803::1757533670::0::1::::PauseMenu<>CanvasLayer<><>0<>0<><>::
+ResultsOverlay.gd::GDScript/GDScript::3691930996656562727::1757884013::0::1::::ResultsOverlay<>CanvasLayer<><>0<>0<><>::
+ResultsOverlay.tscn::PackedScene::527214533148060792::1757907942::0::1::::<><><>0<>0<><>::uid://bsuntgeb7aig2::::res://ui/ResultsOverlay.gd

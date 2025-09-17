@@ -1,0 +1,58 @@
+[gd_scene load_steps=2 format=3 uid="uid://cr6w6wnt1vrh1"]
+
+[ext_resource type="Script" uid="uid://xb8r84vn4kvl" path="res://scripts/paneles/PanelCompletar.gd" id="1_k34si"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_k34si")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="LblEnunciado" type="Label" parent="VBoxContainer"]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 2
+justification_flags = 171
+
+[node name="TxtEntrada" type="LineEdit" parent="VBoxContainer"]
+custom_minimum_size = Vector2(400, 60)
+layout_mode = 2
+size_flags_horizontal = 4
+placeholder_text = "Escribe la palabra…"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="BtnConfirmar" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Confirmar"
+
+[node name="BtnPista" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Pista"
+
+[node name="LblFeedback" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+horizontal_alignment = 1
+justification_flags = 171
+
+[node name="Audio" type="AudioStreamPlayer" parent="VBoxContainer"]

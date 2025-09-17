@@ -1,0 +1,75 @@
+[gd_scene load_steps=3 format=3 uid="uid://cv15mrvw2x0x5"]
+
+[ext_resource type="Texture2D" uid="uid://k660o82rlk3n" path="res://imagenes/Imagen menu principal 1920x1080.png" id="1_2pywn"]
+[ext_resource type="Script" uid="uid://d20e415pw3roq" path="res://scripts/WorldSelect.gd" id="1_mogo3"]
+
+[node name="WorldSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mogo3")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer"]
+layout_mode = 2
+texture = ExtResource("1_2pywn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+custom_minimum_size = Vector2(0, 540)
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Title" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "SELECCIONA EL MUNDO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 45
+alignment = 1
+
+[node name="CardBosque" type="Button" parent="MarginContainer/VBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(300, 420)
+layout_mode = 2
+text = "BOSQUE"
+
+[node name="CardNevado" type="Button" parent="MarginContainer/VBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(300, 420)
+layout_mode = 2
+text = "NIEVE"
+
+[node name="CardCiudad" type="Button" parent="MarginContainer/VBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(300, 420)
+layout_mode = 2
+text = "CIUDAD"
+
+[node name="CardMar" type="Button" parent="MarginContainer/VBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(300, 420)
+layout_mode = 2
+text = "MAR"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="ButtonVolver" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "VOLVER"

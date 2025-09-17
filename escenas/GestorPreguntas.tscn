@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://chfl4nw6hwl3p"]
+
+[ext_resource type="Script" uid="uid://bc3o8gyu4y5ms" path="res://scripts/niveles/GestorPreguntas.gd" id="1_r0bhs"]
+[ext_resource type="PackedScene" uid="uid://bcfqscmm450gd" path="res://escenas/paneles/PanelOpcionMultiple.tscn" id="2_ibll3"]
+[ext_resource type="PackedScene" uid="uid://chlugk0tuerw7" path="res://escenas/paneles/PanelVF.tscn" id="3_i3hbq"]
+[ext_resource type="PackedScene" uid="uid://cr6w6wnt1vrh1" path="res://escenas/paneles/PanelCompletar.tscn" id="4_l1e51"]
+[ext_resource type="PackedScene" uid="uid://cncp87jyp86du" path="res://escenas/paneles/PanelAsociar.tscn" id="5_vpyon"]
+
+[node name="GestorPreguntas" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_r0bhs")
+panel_opcion_multiple = ExtResource("2_ibll3")
+panel_verdadero_falso = ExtResource("3_i3hbq")
+panel_completar = ExtResource("4_l1e51")
+panel_asociar = ExtResource("5_vpyon")
+
+[node name="Contenedor" type="Control" parent="."]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

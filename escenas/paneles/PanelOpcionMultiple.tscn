@@ -1,0 +1,66 @@
+[gd_scene load_steps=2 format=3 uid="uid://bcfqscmm450gd"]
+
+[ext_resource type="Script" uid="uid://u6rpqvc1bffp" path="res://scripts/paneles/PanelOpcionMultiple.gd" id="1_0kkqv"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0kkqv")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="LblEnunciado" type="Label" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(700, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+horizontal_alignment = 1
+autowrap_mode = 1
+
+[node name="GridOpciones" type="GridContainer" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(1500, 600)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 24
+columns = 2
+
+[node name="LblFeedback" type="Label" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(700, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="BtnPista" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Pista"
+
+[node name="BtnConfirmar" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Confirmar"
+
+[node name="Audio" type="AudioStreamPlayer" parent="MarginContainer/VBoxContainer"]
